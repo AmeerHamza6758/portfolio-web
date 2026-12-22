@@ -15,6 +15,8 @@ export const profile = {
   phone: "+92 304 7533611",
   phoneHref: "tel:+923047533611",
   whatsappHref: "https://wa.me/923047533611",
+  website: "https://ameerhamza-soft.vercel.app",
+  websiteLabel: "ameerhamza-soft.vercel.app",
   github: "https://github.com/AmeerHamza6758",
   githubLabel: "github.com/AmeerHamza6758",
   linkedin: "https://www.linkedin.com/in/ameer-hamza-12b389212",

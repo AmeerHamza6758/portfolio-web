@@ -67,6 +67,7 @@ export default function ResumePage() {
                 <a href={`mailto:${profile.email}`}>{profile.email}</a>
               </p>
               <p>
+                <a href={profile.website}>{profile.websiteLabel}</a> |{" "}
                 <a href={profile.linkedin}>{profile.linkedinLabel}</a> |{" "}
                 <a href={profile.github}>{profile.githubLabel}</a>
               </p>

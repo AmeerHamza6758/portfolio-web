@@ -42,8 +42,8 @@ export function ButtonLink({
   children,
   ...rest
 }: ButtonLinkProps) {
-  const isExternal = href.startsWith("http") || href.startsWith("mailto:") || href.startsWith("tel:");
-  if (isExternal) {
+  const isPlainLink = rest.download !== undefined || /^(https?:|mailto:|tel:)/.test(href);
+  if (isPlainLink) {
     return (
       <a
         href={href}

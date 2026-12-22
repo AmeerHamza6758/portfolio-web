@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Inter, Plus_Jakarta_Sans, JetBrains_Mono } from "next/font/google";
 import { SiteBackground } from "@/components/background/site-background";
+import { profile } from "@/data/profile";
 import "./globals.css";
 
 const inter = Inter({
@@ -24,6 +25,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(profile.website),
   title: "Ameer Hamza — Senior Software Engineer & Mobile App Lead",
   description:
     "Portfolio of Ameer Hamza, Senior Software Engineer with 3+ years building Next.js, NestJS, React Native apps (TanStack Query, Deepgram Nova-3, AI Superbills, Firebase), and cloud deployments on AWS EC2, Hostinger VPS, and Hetzner.",
@@ -32,6 +34,10 @@ export const metadata: Metadata = {
     description:
       "Design-to-deployment engineering across Next.js, NestJS, React Native, TanStack Query, AI voice pipelines, PostgreSQL, MongoDB, and cloud infrastructure.",
     type: "website",
+    siteName: "Ameer Hamza",
+  },
+  twitter: {
+    card: "summary_large_image",
   },
 };
 

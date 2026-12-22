@@ -25,6 +25,20 @@ export async function generateMetadata({
   return {
     title: `${project.title} — Ameer Hamza`,
     description: project.summary,
+    openGraph: {
+      title: `${project.title} — Ameer Hamza`,
+      description: project.summary,
+      type: "article",
+      siteName: "Ameer Hamza",
+      images: [
+        {
+          url: "/opengraph-image.jpg",
+          width: 1200,
+          height: 630,
+          alt: "Ameer Hamza, Senior Software Engineer and Mobile App Lead",
+        },
+      ],
+    },
   };
 }
 
